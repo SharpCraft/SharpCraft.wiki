@@ -15,3 +15,4 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 | Homes          	| 1       	| 5        	| 10      	| 15           	| 10             	|
 | ###           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
 | ###           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
+| ###           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
