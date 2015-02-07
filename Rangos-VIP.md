@@ -6,6 +6,7 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 |---------------------	|----------	|------------	|---------	|--------------	|----------------	|
 | Precio              	| Gratuito 	| 2 €/mes    	| 4 €/mes 	| 6 €/mes      	| No disponible. 	|
 | Prefijo              	| No    	| VIP    	| VIP+  	| VIP++      	| VIP-L         	|
+| Etiqueta en la web  	| No    	| Sí    	| Sí  	        | Sí      	| Sí         	        |
 | Sombreros           	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | Colores en carteles 	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | Colores en el chat 	| No       	| No         	| Sí      	| Sí           	| Sí             	|
@@ -13,6 +14,15 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 | Colores en el yunque 	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | /lore         	| No       	| No        	| Sí      	| Sí           	| Sí             	|
 | Homes          	| 1       	| 5        	| 10      	| 15           	| 10             	|
-| ###           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
-| ###           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
-| ###           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
+| /kit           	| Básico (Malo) | VIPh (Normal) | VIPo (Bueno)  | VIPd (Muy bueno)| VIPo (Bueno)     	|
+| Zona VIP (/warp VIP) 	| No       	| Sí        	| Sí      	| Sí           	| Sí             	|
+| Tienda VIP (/warp tiendavip)| No       	| Sí        	| Sí      	| Sí           	| Sí            |
+| Usar botellas de experiencia| No       	| Sí        	| Sí      	| Sí           	| Sí            |
+| Bolsa abisal          | No       	| 9 ranuras     | 27 ranuras   	| 54 ranuras  	| 36 ranuras          	|
+| Acceso prioritario  	| No       	| Sí        	| Sí      	| Sí           	| Sí             	|
+| Volar en tu facción  	| No       	| No        	| Sí      	| Sí           	| Sí             	|
+| /workbench           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
+| Partículas           	| No       	| No        	| 7      	| 14           	| 5             	|
+| /enderchest          	| No       	| No        	| No      	| Sí           	| No             	|
+| Prioridad en el soporte| Baja       	| Baja      	| Media      	| Alta         	| Media             	|
+| Trofeo          	| No       	| No        	| No      	| Sí           	| Sí             	|
