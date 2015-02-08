@@ -7,3 +7,5 @@ Si estás leyendo esto, es que eres nuevo en SharpCraft. Muchos peligros aguarda
  *  Selecciona el servidor en la lista y pulsa en [Jugar en este servidor].
 
 2. **Eligiendo una clase**
+
+[<< Volver](https://github.com/SharpCraft/SharpCraft)
