@@ -26,3 +26,5 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 | /enderchest          	| No       	| No        	| No      	| Sí           	| No             	|
 | Prioridad en el soporte| Baja       	| Baja      	| Media      	| Alta         	| Media             	|
 | Trofeo          	| No       	| No        	| No      	| Sí           	| Sí             	|
+
+[<< Volver](https://github.com/SharpCraft/SharpCraft)
