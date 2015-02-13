@@ -4,6 +4,9 @@ En SharpCraft puedes llegar a dominar la magia para diferentes finalidades, como
 >
 > Estamos implantando cambios en esta característica. Lo que estás leyendo está sujeto a cambios y pronto dejará de estar actualizado.
 
+##Clases
+Cuando entres por primera vez, no tendrás clase. Para ver las clases disponibles usa el comando */class options*, y para elegir una, usa */class profess <clase>*.
+
 1. **Asesino**  
 El asesino es un mercenario entrenado para matar, que usa sus mortíferas dagas y sus fuertes piernas para saltar y moverse sin dificultad y atacar al enemigo por sorpresa. Estos sicarios son expertos en el arte del sigilo y se funden en las sombras de la noche, persiguiendo a su objetivo, hasta que le matan por sorpresa.
 
@@ -27,3 +30,7 @@ E guerrero es un experto en el manejo de las armas, que seguirá ejerciendo su o
    Sanación: = = - - - &nbsp;&nbsp;*Baja*  
    Salud: = = = = - &nbsp;&nbsp;*Alta*  
    Combate: - - - - - &nbsp;&nbsp;*Cuerpo a cuerpo*  
+
+##Árbol de habilidades
+Cada clase tiene un árbol de habilidades que podrás ver con el comando */class skills*. Cada uno de los iconos es una habilidad diferente, con sus propias características.
+
