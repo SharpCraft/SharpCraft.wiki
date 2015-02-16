@@ -10,7 +10,6 @@
     s.parentNode.insertBefore(gcse, s);
   })();
 </script>
-<gcse:search></gcse:search>
 
 ¡Bienvenido, luchador! Esta es la guía, un libro creado para guiar a aquellos que quieran convertirse en maestros de la lucha y la guerra de facciones. Ten siempre esta guía a mano durante tus aventuras.
 
