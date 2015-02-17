@@ -22,7 +22,6 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 | Acceso prioritario  	| No       	| Sí        	| Sí      	| Sí           	| Sí             	|
 | Volar          	| No       	| No        	| Territorios aliados     	|  En todo el mundo     	| Territorios aliados             	|
 | /workbench           	| No       	| No        	| Sí      	| Sí           	| Sí             	|
-| Partículas           	| No       	| No        	| 10      	| 20           	| 10             	|
 | /enderchest          	| No       	| No        	| No      	| Sí           	| No             	|
 | Prioridad en el soporte| Baja       	| Baja      	| Media      	| Alta         	| Media             	|
 | Trofeo          	| No       	| No        	| No      	| Sí           	| Sí             	|
