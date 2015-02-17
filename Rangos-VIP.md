@@ -12,7 +12,7 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 | Colores en el chat 	| No       	| No         	| Sí      	| Sí           	| Sí             	|
 | /recipe        	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | Colores en el yunque 	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
-| /lore         	| No       	| No        	| Sí      	| Sí           	| Sí             	|
+| /addlore         	| No       	| No        	| Sí      	| Sí           	| Sí             	|
 | Homes          	| 1       	| 5        	| 10      	| 15           	| 10             	|
 | /kit           	| Básico (Malo) | VIPh (Normal) | VIPo (Bueno)  | VIPd (Muy bueno)| VIPo (Bueno)     	|
 | Zona VIP (/warp VIP) 	| No       	| Sí        	| Sí      	| Sí           	| Sí             	|
