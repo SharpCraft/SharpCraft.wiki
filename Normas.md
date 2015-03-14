@@ -53,5 +53,7 @@
 ###[Usando GitHub (alta prioridad) >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=denuncia "Requiere una cuenta de GitHub.")
 ###[Usando el foro de la web (baja prioridad) >>](http://sharpcraftfactions.enjin.com/forum "Requiere una cuenta en la web.")
 
-#¿Falta algo?¿Crees que una norma es injusta? [Enviar sugerencia >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=sugerencia)
-#¿Has encontrado un error? [Informar de un error >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=error)
+
+
+###¿Falta algo?¿Crees que una norma es injusta? [Enviar sugerencia >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=sugerencia)
+###¿Has encontrado un error? [Informar de un error >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=error)
