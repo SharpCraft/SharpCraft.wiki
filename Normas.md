@@ -16,7 +16,7 @@
 - **C05: No comercies con coordenadas** - No vendas o compres coordenadas de bases, biomas o enclaves estratégicos en el chat público o privado. Únicamente se permite hacer públicas unas coordenadas si no se recibe nada a cambio.
 - **C06: Usa el chat de manera responsable** - Decir una frase varias veces (spam) o saturar el chat con frases o palabras sin sentido (flood) no está permitido. Cualquier intento de sabotear el chat será penado.
 - **C07: No hagas publicidad** - Hacer publicidad en el chat y pasar IPs no está permitido.
-- **C08: No has pública información personal.** - Revelar cualquier información personal, ya sea tuya o no, no está permitido. Esto incluye, pero no está limitado a, contraseñas, direcciones, correos electrónicos, nombres y apellidos reales o información bancaria.
+- **C08: No hagas pública información personal.** - Revelar cualquier información personal, ya sea tuya o no, no está permitido. Esto incluye, pero no está limitado a, contraseñas, direcciones, correos electrónicos, nombres y apellidos reales o información bancaria.
 - **C09: No compartas cosas ilegales** - Compartir cualquier información ilegal en algún país no está permitido, al igual que quedar en la vida real o planear usar otros medios para compartir sustancias u objetos ilegales.
 
 #Cuentas de usuario
