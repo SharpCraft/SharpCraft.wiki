@@ -50,5 +50,5 @@
 - **E03: No robarás** - Coger objetos de cofres de otras facciones con trucos o errores no está permitido.
 
 #Denunciar a un jugador
-##[Usando GitHub (alta prioridad) >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=denuncia "Requiere una cuenta de GitHub.")
-##[Usando el foro de la web (baja prioridad) >>](http://sharpcraftfactions.enjin.com/forum "Requiere una cuenta en la web.")
+###[Usando GitHub (alta prioridad) >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=denuncia "Requiere una cuenta de GitHub.")
+###[Usando el foro de la web (baja prioridad) >>](http://sharpcraftfactions.enjin.com/forum "Requiere una cuenta en la web.")
