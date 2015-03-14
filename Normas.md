@@ -1,5 +1,11 @@
-**IMPORTANTE: Al jugar en el servidor aceptas haber leído y entendido las normas. Las normas pueden cambiar en cualquier momento.**
+##[<< Volver a la web](http://sharpcraftfactions.enjin.com/ "A la web de SharpCraft.")
+####[<< Volver a la guía](https://github.com/SharpCraft/SharpCraft/wiki "A la página principal de la guía.")
 
+
+**IMPORTANTE: Al jugar en el servidor aceptas haber leído y entendido las normas. Las normas pueden cambiar en cualquier momento.**  
+
+
+####¿Alguien está incumpliendo las normas? [Denunciar a un jugador >>](https://github.com/SharpCraft/SharpCraft/wiki/Normas#Denunciar)
 #Comportamiento y chat
 - **C01: Se respetuoso** - Se respetuoso y cívico con los demás jugadores. No se tolerará ningún tipo de acoso.
 - **C02: Se tolerante** - El sexismo, el recismo, la homofobia o cualquier tipo de discriminación o incitación al odio están prohibidos.
