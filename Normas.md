@@ -55,7 +55,9 @@
   
   
 #Ayúdanos a mejorar la guía
-###¿Falta algo?¿Crees que una norma es injusta? 
-###[Enviar sugerencia >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=sugerencia)
-###¿Has encontrado un error? 
-###[Informar de un error >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=error)
+####¿Falta algo?¿Crees que una norma es injusta? 
+####[Enviar sugerencia >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=sugerencia)
+&nbsp;  
+
+####¿Has encontrado un error? 
+####[Informar de un error >>](https://github.com/SharpCraft/SharpCraft/issues/new?labels=error)
