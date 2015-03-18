@@ -18,6 +18,7 @@
 - **C07: No hagas publicidad** - Hacer publicidad en el chat y pasar IPs no está permitido.
 - **C08: No hagas pública información personal** - Revelar cualquier información personal, ya sea tuya o no, no está permitido. Esto incluye, pero no está limitado a, contraseñas, direcciones, correos electrónicos, nombres y apellidos reales o información bancaria.
 - **C09: No compartas cosas ilegales** - Compartir cualquier información ilegal en algún país no está permitido, al igual que quedar en la vida real o planear usar otros medios para compartir sustancias u objetos ilegales.
+- **C10: Habla en castellano** - Solo se permite el uso del idioma castellano en el chat público. En los canales privados no hay restricción de lenguaje, siempre que el servidor y el cliente de Minecraft pueden soportar los caracteres de ese idoma.
 
 #Cuentas de usuario
 - **U01: Una cuenta por persona** - Sólo se permite una cuenta de usuario por persona física, bajo pena de expulsión permanente de todas las cuentas. Si intentas entrar desde un ordenador distinto, debes hacerlo con la misma cuenta de siempre.
