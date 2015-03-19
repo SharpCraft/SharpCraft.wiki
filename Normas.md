@@ -32,6 +32,7 @@
 - **M03: Respeta el medio ambiente** - Termina de talar todos los árboles, y no destruyas el territorio sin control, recuerda que hay más usuarios buscando recursos. Explota zonas pequeñas y luego extiéndete a otra.
 - **M04: Cuidado con los circuitos de Redstone** - Cualquier circuito de Redstone que de *lag* o afecte a la estabilidad del servidor puede ser eliminado o neutralizado a discreción del Staff sin previo aviso.
 - **M05: No amontones spawners** - No pongas un gran número de spawners en una zona reducida. Cualquier granja de mobs con spawners que de *lag* o afecte a la estabilidad del servidor puede ser eliminada o neutralizada a  discreción del Staff sin previo aviso.
+- **M06: No hagas granjas en el Nether y el End** - No se permite la construcción de granjas de mobs en el Nether ni en el End. Éstas deberán hacerse en el mundo normal.
 
 #Trucos y trampas
 - **T01: No uses _hacks_** - La utilización de *hacks*, *mods* o cualquier tipo de modificación del cliente de Minecraft no está permitida.
