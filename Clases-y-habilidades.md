@@ -27,7 +27,7 @@ El sacerdote es un seguidor de la Senda de la Luz, que busca alcanzar la comuni�
 E guerrero es un experto en el manejo de las armas, que seguirá ejerciendo su oficio hasta morir con honor luchando contra un enemigo. Estos combatientes son muy fuertes y tienen mucho aguante, lo que les permite enfrentarse a grandes hordas de enemigos y contenerlos mientras sus aliados le ayudan desde detrás.  
    
    Daño: = = = - - &nbsp;&nbsp;*Normal*  
-   Sanación: = = - - - &nbsp;&nbsp;*Baja*  
+   Sanación: = = = - - &nbsp;&nbsp;*Normal*  
    Salud: = = = = - &nbsp;&nbsp;*Alta*  
    Combate: - - - - - &nbsp;&nbsp;*Cuerpo a cuerpo*  
 
