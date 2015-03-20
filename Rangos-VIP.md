@@ -9,7 +9,7 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 | Etiqueta en la web  	| No    	| Sí    	| Sí  	        | Sí      	| Sí         	        |
 | Sombreros           	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | Colores en carteles 	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
-| Colores en el chat 	| No       	| No         	| Sí      	| Sí           	| Sí             	|
+| Colores en el chat 	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | /recipe        	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | Colores en el yunque 	| No       	| Sí         	| Sí      	| Sí           	| Sí             	|
 | /addlore         	| No       	| No        	| Sí      	| Sí           	| Sí             	|
