@@ -31,6 +31,12 @@ E guerrero es un experto en el manejo de las armas, que seguirá ejerciendo su o
    Salud: = = = = - &nbsp;&nbsp;*Alta*  
    Combate: - - - - - &nbsp;&nbsp;*Cuerpo a cuerpo*  
 
+4. **Chamán**
+
+   Daño: = = = - - &nbsp;&nbsp;*Normal*  
+   Sanación: = = - - - &nbsp;&nbsp;*Baja*  
+   Salud: = = = - - &nbsp;&nbsp;*Normal*  
+   Combate: = = - - - &nbsp;&nbsp;*Prefiere cuerpo a cuerpo* 
 ##Árbol de habilidades
 Cada clase tiene un árbol de habilidades que podrás ver con el comando */class skills*. Cada uno de los iconos es una habilidad diferente, con sus propias características.
 
