@@ -29,7 +29,7 @@ E guerrero es un experto en el manejo de las armas, que seguirá ejerciendo su o
    Daño: = = = - - &nbsp;&nbsp;*Normal*  
    Sanación: = = = - - &nbsp;&nbsp;*Normal*  
    Salud: = = = = - &nbsp;&nbsp;*Alta*  
-   Combate: - - - - - &nbsp;&nbsp;*Cuerpo a cuerpo*  
+   Combate: = - - - - &nbsp;&nbsp;*Cuerpo a cuerpo*  
 
 4. **Chamán**
 
