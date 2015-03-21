@@ -26,4 +26,4 @@ Los rangos VIP son un conjunto de características exclusivas que adquieres a ca
 | Prioridad en el soporte| Baja       	| Baja      	| Media      	| Alta         	| Media             	|
 | Trofeo          	| No       	| No        	| No      	| Sí           	| Sí             	|
 
-[<< Volver](https://github.com/SharpCraft/SharpCraft)
+[<< Volver](https://github.com/SharpCraft/SharpCraft/wiki/Tienda-de-gemas-y-donaciones)
