@@ -41,3 +41,5 @@ Para este método solo necesitas acceso a un servicio de correo electrónico. Si
 
 **1.** Envíanos un correo a ***sharpcraftfactions@gmail.com***  
 **2.** Comprueba el correo regularmente hasta recibir una respuesta.
+
+[<< Volver](https://github.com/SharpCraft/SharpCraft/wiki/Normas,-moderaci%C3%B3n-y-denuncias)
