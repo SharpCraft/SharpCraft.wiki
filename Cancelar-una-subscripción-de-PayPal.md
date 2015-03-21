@@ -27,4 +27,4 @@ Si has adquirido un objeto de suscripción y quieres cancelarla, deberás hacerl
 Estas son las instrucciones que ha proporcionado el soporte de PayPal para cancelar suscripciones:
 https://www.paypal.com/es/webapps/helpcenter/helphub/article/?solutionId=FAQ1768&topicID=&m=ARA
 
-https://github.com/SharpCraft/SharpCraft/wiki/Tienda-de-gemas-y-donaciones
+[<< Volver](https://github.com/SharpCraft/SharpCraft/wiki/Tienda-de-gemas-y-donaciones)
