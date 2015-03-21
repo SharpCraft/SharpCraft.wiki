@@ -5,4 +5,4 @@
 - [Rangos VIP](https://github.com/SharpCraft/SharpCraft/wiki/Rangos-VIP)
 - [Cancelar una subscripción de PayPal](https://github.com/SharpCraft/SharpCraft/wiki/Cancelar-una-subscripci%C3%B3n-de-PayPal)
 
-[<< Volver](https://github.com/SharpCraft/SharpCraft)
+[<< Volver](https://github.com/SharpCraft/SharpCraft/wiki)
