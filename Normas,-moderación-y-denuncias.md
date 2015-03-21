@@ -4,6 +4,6 @@ El desconocimiento de las normas no es excusa, siempre debes cumplirlas, por lo 
 
 #[Normas del servidor >>](https://github.com/SharpCraft/SharpCraft/wiki/Normas)
 
-#Sistema de denuncias y tiques >>
+#[Sistema de denuncias y tiques >>](https://github.com/SharpCraft/SharpCraft/wiki/Contactar-con-el-Staff:-informar-de-un-problema-o-denunciar-a-un-jugador)
 
 [<< Volver](https://github.com/SharpCraft/SharpCraft)
