@@ -2,7 +2,7 @@
 
 Selecciona una categoría:
 
-- [Normas](https://github.com/SharpCraft/SharpCraft/wiki/Normas)
+- [Normas, moderación y denuncias](https://github.com/SharpCraft/SharpCraft/wiki/Normas,-moderaci%C3%B3n-y-denuncias)
 
 >***GUÍA EN DESARROLLO***
 >
