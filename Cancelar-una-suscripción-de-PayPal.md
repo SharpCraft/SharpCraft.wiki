@@ -1,0 +1,1 @@
+Si has adquirido un 
