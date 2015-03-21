@@ -3,6 +3,7 @@
 Selecciona una categoría:
 
 - [Normas, moderación y denuncias](https://github.com/SharpCraft/SharpCraft/wiki/Normas,-moderaci%C3%B3n-y-denuncias)
+- [Tienda de gemas y donaciones](https://github.com/SharpCraft/SharpCraft/wiki/Tienda-de-gemas-y-donaciones)
 
 >***GUÍA EN DESARROLLO***
 >
