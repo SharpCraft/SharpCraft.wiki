@@ -2,7 +2,7 @@ En SharpCraft tenemos normas de cumplimiento **obligatorio** creadas para garant
 
 El desconocimiento de las normas no es excusa, siempre debes cumplirlas, por lo que es importante **leer las normas antes de entrar a jugar por primera vez**.
 
-#[Normas del servidor >>](# "Esta página no existe")
+#[Normas del servidor >>](https://github.com/SharpCraft/SharpCraft/wiki/Normas)
 
 #Sistema de denuncias y tiques >>
 
