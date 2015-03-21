@@ -2,6 +2,8 @@
 
 Selecciona una categoría:
 
+- [Normas](https://github.com/SharpCraft/SharpCraft/wiki/Normas)
+
 >***GUÍA EN DESARROLLO***
 >
 >Algunas páginas se encuentran incompletas o aún no han sido añadidas. Por favor, disculpe las molestias.
