@@ -10,5 +10,19 @@ Si has adquirido un objeto de suscripción y quieres cancelarla, deberás hacerl
 **2.** Inicia sesión con la cuenta que tiene la suscripción activa.
 ![Inicia sesión en PayPal](http://i.imgur.com/O8ATHc6.png)
 
-**3.** Haz clic en **Mi cuenta** \> **Historial**
-![Accede a tu historial](http://imgur.com/3EHQD8m)
+**3.** Haz clic en **Mi cuenta** \> **Historial** 
+
+**4.** Busca la suscripción en tu historial. Puedes refinar la búsqueda pulsando en **Más filtros** > **Suscripciones y acuerdos** > **Pagos periódicos** o introduciendo el periodo de fechas entre las que se inició la suscripción.  
+![Busca la suscripción en tu historial](http://i.imgur.com/3EHQD8m.jpg)
+
+**5.** Cuando hayas encontrado la suscripción, pulsa en **Detalles**
+![Entra en los detalles de la subscripción](http://i.imgur.com/LsRubnk.png)
+
+**6.** Pulsa en **Cancelar**.
+![Cancela la suscripción](http://i.imgur.com/MmBCZG6.png)
+
+**7.** Si todo ha ido bien, PayPal debería mostrarte una confirmación.
+
+##Método 2: instrucciones proporcionadas por el soporte de PayPal
+Estas son las instrucciones que ha proporcionado el soporte de PayPal para cancelar suscripciones:
+https://www.paypal.com/es/webapps/helpcenter/helphub/article/?solutionId=FAQ1768&topicID=&m=ARA
