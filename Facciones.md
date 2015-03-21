@@ -54,3 +54,5 @@ Por lo tanto, si un miembro de la facción muere y el poder baja hasta que es in
 La relación se expresa de la siguiente forma: ***Chunks conquistados/Poder actual/Poder máximo***. Puedes visualizar la información de tu facción con */f faction*.
 
 Por ejemplo, hay una facción llamada LosMejores, que tiene 3 miembros y su poder es 14/30, que está siendo atacada por una segunda facción llamada Caballeros que tiene 5 miembros y su poder es 42/50. La facción LosMejores tiene solo 10 *chunks* conquistados, por lo que Caballeros, aunque tenga más poder, no puede conquistarlos, ya que LosMejores no es vulnerable (10/14/30). Pero, entonces, Caballeros empieza a matar a miembros de LosMejores hasta que éstos tienen solamente 10/30 de poder. Como la relación de LosMejores es 10/10/30, aún no son vulnerables, pero al morir un miembro otra vez, el poder cae a 8/30 y entonces LosMejores pasa a tener más *chunks* conquistados que poder, y ya es vulnerable (10/8/30). Caballeros puede conquistar en ese momento 2 *chunks* de LosMejores para él, hasta que la relación volvería a ser positiva (8/8/30).
+
+[<< Volver](https://github.com/SharpCraft/SharpCraft/wiki)
