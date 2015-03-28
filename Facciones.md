@@ -21,11 +21,11 @@ Para ascender a un miembro se usa el comando */f promote \<jugador>*, y para deg
 
 ###Sistema de poder
 - **Cada uno de los jugadores de SharpCraft tiene un poder que varía entre el 0 y el 10. Cuando se crea una facción, su poder es la suma del poder de los miembros:**  
-![Fórmula poder de facción](http://www.sciweavers.org/upload/Tex2Img_1426933507/render.png)  
+![Fórmula poder de facción](http://i.imgur.com/5N5hA3l.png)  
 donde Pf es el poder de la facción y Pm el poder de cada uno de los miembros.
 
 - Por lo tanto, como el límite de poder de cada miembro es 10 y el mínimo 0, el mínimo y el máximo de poder de una facción son:  
-![Poder mínimo y máximo de una facción](http://www.sciweavers.org/upload/Tex2Img_1426933859/render.png)  
+![Poder mínimo y máximo de una facción](http://i.imgur.com/gjppeUe.png)  
 donde N es el número de miembros de la facción.  
 Es decir, **el poder de una facción siempre oscila entre 0 y 10 veces el número de miembros**.
 
