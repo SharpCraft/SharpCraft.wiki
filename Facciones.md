@@ -20,20 +20,18 @@ Las facciones tienen una jerarquía de rangos interna. Los rangos son los siguie
 Para ascender a un miembro se usa el comando */f promote \<jugador>*, y para degradarlo */f demote \<jugador>*. Si el líder quiere traspasar su tarea a otro miembro de confianza (¡ATENCIÓN, PROCESO IRREVERSIBLE!) puede hacerlo con */f leader \<jugador>*.
 
 ###Sistema de poder
-- **Cada uno de los jugadores de SharpCraft tiene un poder que varía entre el 0 y el 10. Cuando se crea una facción, su poder es la suma del poder de los miembros:**  
+- **Cada uno de los jugadores de SharpCraft tiene un poder que varía entre el -10 y el 10. Cuando se crea una facción, su poder es la suma del poder de los miembros:**  
 ![Fórmula poder de facción](http://i.imgur.com/5N5hA3l.png)  
 donde Pf es el poder de la facción y Pm el poder de cada uno de los miembros.
 
-- Por lo tanto, como el límite de poder de cada miembro es 10 y el mínimo 0, el mínimo y el máximo de poder de una facción son:  
-![Poder mínimo y máximo de una facción](http://i.imgur.com/gjppeUe.png)  
-donde N es el número de miembros de la facción.  
-Es decir, **el poder de una facción siempre oscila entre 0 y 10 veces el número de miembros**.
+- Por lo tanto, como el límite de poder de cada miembro es 10 y el mínimo -10, el mínimo y el máximo de poder de una facción son el número de miembros multiplicados por el mínimo y el máximo.
+Es decir, **el poder de una facción siempre oscila entre -10 y 10 veces el número de miembros**.
 
 - El poder se va ganando en el tiempo. Cada hora se ganan dos puntos de poder, hasta alcanzar el límite de 10, pero se pierden 2 por cada vez que se muere. Es decir, **el poder se gana jugando sin morir**.
 
-- **Una facción no pierde poder cuando se invita a alguien que muere mucho**, porque todos los miembros anteriores siguen conservando su poder, y el nuevo miembro solo puede sumar. Si el nuevo miembro muere hasta llegar a 0, el poder de la facción será el mismo de antes, y si es diferente de cero, la facción tendrá más poder.
+- **Una facción pierde poder cuando invita a alguien que muere mucho**, porque si un mismo miembro pierde más poder del que puede tener pasa a tener poder negativo, lo que permite conquistar facciones cuyos miembros suelen estar inactivos.
 
-Por ejemplo, si hay una facción llamada LosMejores formada por los miembros A, B y C, el poder mínimo será 0 y el máximo 30 (10 x 3). Si el miembro A tiene 5 puntos de poder, B tiene 3 y C tiene 6, el poder de la facción será la suma, 14, de un máximo de 30 (14/30). Si en ese momento invitan a un miembro D que tiene 2 de poder y éste acepta, la facción pasará a tener 16 de poder. Si este nuevo miembro muere, su poder bajará a 0, y el de la facción a 14 otra vez. Si D vuelve a morir no pasará nada, porque ese miembro ya tiene 0, y el poder de la facción seguirá en 14.
+Por ejemplo, si hay una facción llamada LosMejores formada por los miembros A, B y C, el poder mínimo será -30 y el máximo 30. Si el miembro A tiene 5 puntos de poder, B tiene 3 y C tiene 6, el poder de la facción será la suma, 14, de un máximo de 30 (14/30). Si en ese momento invitan a un miembro D que tiene 2 de poder y éste acepta, la facción pasará a tener 16 de poder. Si este nuevo miembro muere, su poder bajará a 0, y el de la facción a 14 otra vez. Si D vuelve a morir su poder bajará a -2, y su facción pasará a tener 12 puntos de poder.
 
 ###Chunks y protección
 <img src="http://vignette4.wikia.nocookie.net/minecraft/images/e/ec/Chunk.png/revision/latest?cb=20111215173429" height="850" width="160" align="left" hspace=5px>
